@@ -1,0 +1,8 @@
+{
+  "network": {
+    "allowedDomains": [
+      "docs.claude.com",
+      "*.claude.com"
+    ]
+  }
+}
